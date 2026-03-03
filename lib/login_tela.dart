@@ -66,7 +66,7 @@ class _LoginTelaState extends State<LoginTela> {
 
                 // 🔹 SENHA
                 const Text(
-                  "Senha",
+                  "SANHA",
                   style: TextStyle(
                     color: Colors.white,
                     fontSize: 16,
