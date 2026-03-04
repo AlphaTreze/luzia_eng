@@ -1,5 +1,6 @@
 import 'dart:async';
 import 'package:flutter/material.dart';
+import 'package:luzia_eng/utils/cores.dart';
 import 'login_tela.dart';
 
 class SplashTela extends StatefulWidget {
@@ -11,15 +12,11 @@ class SplashTela extends StatefulWidget {
 
 class _SplashTelaState extends State<SplashTela> {
 
-  // 🎨 CORES DO PADRÃO
-  static const Color corFundo = Color(0xFF1B1B2B);
-  static const Color corDourado = Color(0xFFD4AF37);
-
   @override
   void initState() {
     super.initState();
 
-    // ⏱ tempo da splash
+    // ⏱ tempo da splash (lembrar de alterar o tempo)
     Timer(const Duration(seconds: 5), () {
 
       Navigator.pushReplacement(
@@ -35,7 +32,7 @@ class _SplashTelaState extends State<SplashTela> {
   @override
   Widget build(BuildContext context) {
     return Scaffold(
-      backgroundColor: corFundo,
+      backgroundColor: Cores.CINZA_FUNDO,
       body: Center(
         child: Column(
           mainAxisAlignment: MainAxisAlignment.center,
@@ -53,7 +50,7 @@ class _SplashTelaState extends State<SplashTela> {
               height: 28,
               child: CircularProgressIndicator(
                 strokeWidth: 2.5,
-                color: corDourado,
+                color: Cores.BEGE_LOADING,
               ),
             ),
           ],

@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart';
 import 'regimento_tela.dart';
+import 'widgets/input_padrao_senha.dart';
 
 class LoginTela extends StatefulWidget {
   const LoginTela({super.key});
@@ -75,34 +76,13 @@ class _LoginTelaState extends State<LoginTela> {
 
                 const SizedBox(height: 8),
 
-                TextField(
-                  obscureText: _obscurePassword,
-                  style: const TextStyle(color: Colors.black),
-                  decoration: InputDecoration(
-                    filled: true,
-                    fillColor: Colors.grey.shade300,
-                    border: OutlineInputBorder(
-                      borderRadius: BorderRadius.circular(14),
-                      borderSide: BorderSide.none,
-                    ),
-                    contentPadding: const EdgeInsets.symmetric(
-                      horizontal: 20,
-                      vertical: 16,
-                    ),
-                    suffixIcon: IconButton(
-                      icon: Icon(
-                        _obscurePassword
-                            ? Icons.visibility_off
-                            : Icons.visibility,
-                        color: Colors.grey,
-                      ),
-                      onPressed: () {
-                        setState(() {
-                          _obscurePassword = !_obscurePassword;
-                        });
-                      },
-                    ),
-                  ),
+                InputPadraoSenha(
+                  obscurePassword: _obscurePassword,
+                  onPressed: () {
+                    setState(() {
+                      _obscurePassword = !_obscurePassword;
+                    });
+                  },
                 ),
 
                 const SizedBox(height: 10),
